@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋 I'm Sushant Kalamani</h1>
-<h3 align="center">Data Engineering Intern @ Plume Design | AI/ML Trainee @ Gradious (Ex)</h3>
+<h3 align="center">Data Engineer @ Plume Design Inc.</h3>
 
 <p align="center">
   <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExMG13NjQyb2J4Z2U4NndjMnlqdmU1dm1nMGRxZWo5c2djN2l2Nmx5YyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Gf5QiP1TWCO8qYKmt7/giphy.gif" width="300" />
@@ -9,7 +9,7 @@
 
 ### 👨‍💻 About Me
 
-- 💼 **Currently:** Data Engineering Intern at **Plume Design**
+- 💼 **Currently:** Data Engineer at **Plume Design Inc.**
 - 🎓 **B.Tech in Electronics & Computer Engineering**, Walchand Institute of Technology (CGPA: 8.9)
 - 🔧 Experienced in building **data pipelines, workflow orchestration, and database management**
 - 🌱 Learning and exploring **Advanced Data Engineering, ML, and Generative AI**
