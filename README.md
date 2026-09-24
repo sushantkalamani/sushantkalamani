@@ -20,7 +20,7 @@
 
 ### 🚀 Experience
 
-#### 🧠 Data Engineering Intern @ Plume Design *(Jan 2025 - Present)*
+#### 🧠 Data Engineering @ Plume Design *(Jan 2025 - Present)*
 - Manage and monitor **Airflow DAGs** and **Databricks pipelines**
 - Handle **RCA, debugging, and workflow orchestration** for production data systems  
 - Contributed to **Airflow migration (1.x → 2.x → 3.x)** and improved workflow stability  
