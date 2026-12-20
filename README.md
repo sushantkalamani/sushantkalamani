@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Sushant Kalamani — Data Engineer at Plume Design · Building towards Data Systems and AI" src="./assets/hero-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=2" />
+    <img alt="Sushant Kalamani — Data Engineer at Plume Design · Building towards Data Systems and AI" src="./assets/hero-dark.svg?v=2" width="100%" />
   </picture>
 </p>
 
@@ -25,9 +25,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-    <img alt="02 yrs at Plume Design · 8+ prod deployments · 5–14h to 7m DQ job RCA fix · 85 GiB Delta storage reclaimed" src="./assets/stats-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg?v=2" />
+    <img alt="02 yrs at Plume Design · 8+ prod deployments · 5–14h to 7m DQ job RCA fix · 85 GiB Delta storage reclaimed" src="./assets/stats-dark.svg?v=2" width="100%" />
   </picture>
 </p>
 
