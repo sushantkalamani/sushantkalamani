@@ -1,83 +1,52 @@
-<h1 align="center">Hi 👋 I'm Sushant Kalamani</h1>
-<h3 align="center">Data Engineer @ Plume Design Inc.</h3>
+<img align="right" width="132" alt="Sushant Kalamani — Data Engineer at Plume Design, Pune" src="./assets/sushant-kalamani.jpeg" />
 
-<p align="center">
-  <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExMG13NjQyb2J4Z2U4NndjMnlqdmU1dm1nMGRxZWo5c2djN2l2Nmx5YyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Gf5QiP1TWCO8qYKmt7/giphy.gif" width="300" />
-</p>
+# Sushant Kalamani
 
----
+**Data Engineer at Plume Design** · Pune, India · *Building towards Data Systems and AI*
 
-### 👨‍💻 About Me
+I build production Spark, Airflow, and Delta Lake pipelines across **8+ deployments** on AWS and GCP — and the AI/agent tooling that takes on-call root-cause analysis from hours to minutes.
 
-- 💼 **Currently:** Data Engineer at **Plume Design Inc.**
-- 🎓 **B.Tech in Electronics & Computer Engineering**, Walchand Institute of Technology (CGPA: 8.9)
-- 🔧 Experienced in building **data pipelines, workflow orchestration, and database management**
-- 🌱 Learning and exploring **Advanced Data Engineering, ML, and Generative AI**
-- 💬 Ask me about **Python, Airflow, Data Pipelines, SQL, and Automation**
-- ⚡ Fun fact: I love reading, gaming, and exploring tech that scales
+Outside work, I benchmark local LLMs on an M2 Pro, lift weights (built [Iron Log](https://sushantkalamani.github.io/iron-log/) so I could track sets offline at the gym), and study inference engine internals.
+
+**[sushantkalamani.netlify.app](https://sushantkalamani.netlify.app/)** · **[LinkedIn](https://www.linkedin.com/in/sushantkalamani/)** · **[Email](mailto:sushantkalamani@gmail.com)**
 
 ---
 
-### 🚀 Experience
+## Experience
 
-#### 🧠 Data Engineering @ Plume Design *(Jan 2025 - Present)*
-- Manage and monitor **Airflow DAGs** and **Databricks pipelines**
-- Handle **RCA, debugging, and workflow orchestration** for production data systems  
-- Contributed to **Airflow migration (1.x → 2.x → 3.x)** and improved workflow stability  
-- Built scalable data ingestion and enrichment services for metadata cataloging
+**Data Engineer · Plume Design** *(Jan 2026 – Present)*
+- **Near-real-time pipelines:** Shipped **7 Spark/Scala & Airflow pipelines** moving network analytics from daily batches to **15-min and hourly** updates across **8+ prod deployments** (PII + anonymized Delta tables).
+- **EMR on EKS migration:** Moved legacy Databricks reporting jobs to **Airflow on EMR on EKS** — **23 output tables** verified against production with **0 logic bugs**.
+- **Lakehouse & live RCA:** Redesigned live Delta freshness tables (**85 GiB / 780k files** reclaimed) and traced root causes across Spark shuffle, Delta MERGE, Postgres (**32 TiB bloat**), and K8s sidecars — cutting a data-quality job from **5–14h → 7 min**.
 
-#### 🤖 AI/ML Trainee @ Gradious *(Mar 2024 - Dec 2024)*
-- Developed **end-to-end ML pipelines** for preprocessing, training, and evaluation  
-- Improved **model accuracy and reproducibility** through systematic experiments  
-- Collaborated in team-based projects focused on **data cleaning and feature engineering**
+**Data Engineering Intern · Plume Design** *(Jan 2025 – Dec 2025)*
+- First-line incident responder across Airflow and Databricks, zero-downtime **Airflow 1.x → 2.x → 3.x** upgrades, and top committer on [Project Lumos](https://github.com/goyal-chintan/project-lumos).
 
----
-
-### 🧩 Projects
-
-- **🗃️ Data Cataloging (Plume)**  
-  Designed a Python-based metadata management toolkit integrating with **DataHub** — supports ingestion, lineage, profiling, and RBAC via YAML and CLI.  
-  *[View Project](https://drive.google.com/drive/folders/11mneI2j8CcoxM3JljUh5wGEfhd-kaj8T?usp=sharing)*
-
-- **🍽️ Restaurant Recommendation System**  
-  Built a hybrid recommendation engine using **collaborative + content-based filtering** for personalized restaurant suggestions.  
-  *[GitHub Repository](https://github.com/sushantkalamani/Restaurant_Recommendation_System)*
-
-- **📞 Smart India Hackathon 2023 Project**  
-  Led a team to develop a **call sentiment analysis system** detecting emotions and trends from voice calls.  
-  *[GitHub Repository](https://github.com/sushantkalamani/Smart_India_Hackathon)*
+**B.Tech in Electronics & Communication · Walchand Institute of Technology** *(2022 – 2025 · 8.9 CGPA)*
 
 ---
 
-### 🎓 Certifications
+## Selected Work
 
-- 🎯 **IBM Data Science Specialization (Coursera)** – 10-course series  
-  *[View Certificate](https://drive.google.com/drive/folders/11mneI2j8CcoxM3JljUh5wGEfhd-kaj8T?usp=sharing)*  
-- 📊 **Career Essentials in Data Analysis** – Microsoft & LinkedIn Learning  
-  *[View Certificate](https://www.linkedin.com/learning/certificates/d951ee0a2c7ecec28a922fce4e28fc68314f5fa5858169af1e28a95e58579a6a?trk=share_certificate)*
-
----
-
-### 🛠️ Skills & Tools
-
-- **Data Engineering:** Data Modeling, ETL Pipelines, Data Integration, Airflow, Databricks  
-- **Programming:** Python (Pandas, NumPy, PySpark), SQL, Shell Scripting  
-- **Databases:** MySQL, PostgreSQL, MongoDB  
-- **Machine Learning:** Scikit-learn, TensorFlow, PyTorch  
-- **Version Control:** Git, GitHub  
-- **Visualization:** Power BI, Matplotlib, Seaborn  
+- **Weave** — Living architecture map across **125 repos** (`123` commit-anchored evidence cards, `207` code-backed HTTP/Kafka/gRPC links, `601` tests), built via parallel verifier & bug-hunt agent teams.
+- **Multi-Agent RCA & Agent Skills** — 5-agent investigator (Jira, Slack, code at deployed tag, docs) + reusable debugging skills powering **200+ source-checked runbooks**.
+- **[Project Lumos](https://github.com/goyal-chintan/project-lumos)** — Open-source DataHub CLI for multi-source ingestion, lineage, RBAC, and data-quality checks.
+- **[Iron Log](https://sushantkalamani.github.io/iron-log/)** — Single-file, offline-first workout PWA tuned for iOS (`e1RM` progression, PR tracking, consistency heatmap).
 
 ---
 
-### 🌐 Connect With Me
+## ML Systems Lab
 
-<p align="center">
-  <a href="https://github.com/sushantkalamani"><img alt="GitHub" src="https://img.shields.io/badge/-GitHub-black?style=flat-square&logo=github"></a>
-  <a href="https://www.linkedin.com/in/sushantkalamani/"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin"></a>
-  <a href="mailto:sushantkalamani@gmail.com"><img alt="Email" src="https://img.shields.io/badge/-Email-c14438?style=flat-square&logo=gmail&logoColor=white"></a>
-  <a href="https://www.instagram.com/ant__sush/"><img alt="Instagram" src="https://img.shields.io/badge/-Instagram-C13584?style=flat-square&logo=instagram&logoColor=white"></a>
-</p>
+- **[Sarvam-1 on Apple Silicon](https://github.com/sushantkalamani/explore-llm)** — MLX vs. Transformers on M2 Pro (`~7×` faster TTFT at 4-bit vs. fp16; `3.1×` throughput from batch 1 → 4).
+- **Inside the vLLM Engine** — 49-question source-code map across 20 subsystems of vLLM v1 (PagedAttention, KV-cache lifecycle, prefix caching, chunked prefill, preemption).
+- **Transformers for Inference** — KV-cache memory math, prefill (compute) vs. decode (bandwidth) bottlenecks, and `makemore` from scratch.
 
 ---
 
-📫 **Reach me at:** [sushantkalamani@gmail.com](mailto:sushantkalamani@gmail.com)
+<img align="right" width="148" alt="Tetris pieces assembling into a QR code" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExMG13NjQyb2J4Z2U4NndjMnlqdmU1dm1nMGRxZWo5c2djN2l2Nmx5YyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Gf5QiP1TWCO8qYKmt7/giphy.gif" />
+
+## Core Stack
+
+- **Data & Infra:** Apache Spark · Scala · Apache Airflow · Delta Lake · EMR on EKS · Databricks · Kafka · Kubernetes · AWS · GCP
+- **Systems & Stores:** Python · SQL · PostgreSQL · MongoDB · Docker · CI/CD
+- **AI & Inference:** Multi-Agent Systems · MCP · Claude Code · vLLM · MLX · Quantization
