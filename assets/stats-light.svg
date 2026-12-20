@@ -1,0 +1,22 @@
+<svg width="840" height="96" viewBox="0 0 840 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="02 yrs at Plume Design · 8+ prod deployments · 5–14h to 7m DQ job RCA fix · 85 GiB Delta storage reclaimed">
+  <rect width="840" height="96" rx="14" fill="#f8fafc"/>
+  <rect x="0.75" y="0.75" width="838.5" height="94.5" rx="13.25" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <line x1="210" y1="22" x2="210" y2="74" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="420" y1="22" x2="420" y2="74" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="630" y1="22" x2="630" y2="74" stroke="#e2e8f0" stroke-width="1"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="105" y="45" font-size="26" font-weight="750" letter-spacing="-0.6" fill="#0f172a">02 yrs</text>
+    <text x="105" y="68" font-size="12.5" font-weight="400" fill="#475569">at Plume Design</text>
+
+    <text x="315" y="45" font-size="26" font-weight="750" letter-spacing="-0.6" fill="#0284c7">8+</text>
+    <text x="315" y="68" font-size="12.5" font-weight="400" fill="#475569">prod deployments</text>
+
+    <text x="525" y="45" font-size="26" font-weight="750" letter-spacing="-0.6" fill="#0f172a">5–14h → 7m</text>
+    <text x="525" y="68" font-size="12.5" font-weight="400" fill="#475569">DQ job RCA fix</text>
+
+    <text x="735" y="45" font-size="26" font-weight="750" letter-spacing="-0.6" fill="#0284c7">85 GiB</text>
+    <text x="735" y="68" font-size="12.5" font-weight="400" fill="#475569">Delta storage reclaimed</text>
+  </g>
+</svg>

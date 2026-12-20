@@ -23,9 +23,13 @@
 
 <br />
 
-| **02 yrs** | **8+** | **5–14h → 7m** | **85 GiB** |
-| :---: | :---: | :---: | :---: |
-| <sub>at Plume Design</sub> | <sub>prod deployments</sub> | <sub>DQ job RCA fix</sub> | <sub>Delta storage reclaimed</sub> |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img alt="02 yrs at Plume Design · 8+ prod deployments · 5–14h to 7m DQ job RCA fix · 85 GiB Delta storage reclaimed" src="./assets/stats-dark.svg" width="100%" />
+  </picture>
+</p>
 
 ---
 
