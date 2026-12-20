@@ -1,7 +1,9 @@
-<h1 align="center">Sushant Kalamani</h1>
 <p align="center">
-  Data Engineer at <strong>Plume Design</strong><br />
-  <em>Building towards Data Systems and AI</em>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Sushant Kalamani — Data Engineer at Plume Design · Building towards Data Systems and AI" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
@@ -9,34 +11,75 @@
 </p>
 
 <p align="center">
-  I build production pipelines with <strong>Spark, Airflow, and Delta Lake</strong> — and the tools that make them easier to run and debug.<br />
+  I build production pipelines with <strong>Spark, Airflow, and Delta Lake</strong> — and the AI tooling that takes on-call RCA from hours to minutes.<br />
   Outside work: benchmarking local LLMs on an M2 Pro, lifting weights, and building small offline-first tools.
 </p>
+
+<p align="center">
+  <a href="https://sushantkalamani.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-sushantkalamani.netlify.app-38bdf8?style=flat-square&labelColor=0d1117" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sushantkalamani/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
+  <a href="mailto:sushantkalamani@gmail.com"><img src="https://img.shields.io/badge/Email-sushantkalamani%40gmail.com-e2e8f0?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
+</p>
+
+<br />
+
+| **02 yrs** | **8+** | **5–14h → 7m** | **85 GiB** |
+| :---: | :---: | :---: | :---: |
+| <sub>at Plume Design</sub> | <sub>prod deployments</sub> | <sub>DQ job RCA fix</sub> | <sub>Delta storage reclaimed</sub> |
 
 ---
 
 ### Selected Work
 
-| Project | About |
+| Project | Impact |
 | :--- | :--- |
-| **Weave** | Living architecture map across 125 repos, built from code with AI agent teams |
-| **Multi-Agent RCA** | 5-agent incident investigator turning hours of on-call triage into minutes |
-| **[Sarvam-1 on Apple Silicon](https://github.com/sushantkalamani/explore-llm)** | MLX vs. Transformers benchmarks — `~7×` faster TTFT at 4-bit |
-| **[Project Lumos](https://github.com/goyal-chintan/project-lumos)** | Open-source DataHub CLI for ingestion, lineage, RBAC & data quality |
-| **[Iron Log](https://sushantkalamani.github.io/iron-log/)** | Single-file, offline-first workout tracker PWA tuned for iOS |
+| **Weave** | Living architecture map across **125 repos** — `123` commit-anchored evidence cards, `207` code-backed links, `601` tests, built with parallel AI agent teams |
+| **Near-Real-Time Analytics** | **7 Spark/Scala & Airflow pipelines** moving network analytics from daily batches to **15-min & hourly** updates (PII + anonymized Delta tables) |
+| **EMR on EKS Migration** | Moved legacy Databricks reporting jobs to Airflow on EMR on EKS — **23 output tables** verified against prod with **0 logic bugs** |
+| **Multi-Agent RCA & Skills** | 5-agent investigator (Jira, Slack, code at deployed tag, docs) + reusable debugging skills powering **200+ source-checked runbooks** |
+| **[Project Lumos](https://github.com/goyal-chintan/project-lumos)** | Open-source DataHub CLI (top committer) — ingestion, lineage, RBAC & data-quality checks |
+| **[Iron Log](https://sushantkalamani.github.io/iron-log/)** | Single-file, offline-first workout PWA tuned for iOS (`e1RM` charts, PR tracking, heatmap) |
 
 ---
 
-### Right Now
+### ML Systems Lab
 
-- **Work** — Data Engineer at **Plume Design** (real-time pipelines across 8+ prod deployments, EMR on EKS, lakehouse tuning)
-- **Exploring** — **vLLM** internals (PagedAttention, KV-cache math) & local inference
-- **Education** — B.Tech in Electronics & Computer Engineering, Walchand Institute of Technology *(2025)*
+| Exploration | Notes |
+| :--- | :--- |
+| **[Sarvam-1 on Apple Silicon](https://github.com/sushantkalamani/explore-llm)** | MLX vs. Transformers on M2 Pro — **`~7×` faster TTFT** (4-bit vs fp16), **`3.1×` throughput** (batch 1 → 4) |
+| **Inside the vLLM Engine** | **49-question** source-code map across **20 subsystems** of vLLM v1 (PagedAttention, KV-cache, prefix caching, chunked prefill) |
+| **Transformers for Inference** | First-principles KV-cache memory math, prefill vs. decode bounds & `makemore` from scratch |
 
 ---
 
-<p align="center">
-  <a href="https://sushantkalamani.netlify.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/sushantkalamani/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-  <a href="mailto:sushantkalamani@gmail.com"><strong>Email</strong></a>
+### Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Apache%20Spark-161b22?style=flat-square&logo=apachespark&logoColor=38bdf8" alt="Apache Spark" />
+  <img src="https://img.shields.io/badge/Scala-161b22?style=flat-square&logo=scala&logoColor=38bdf8" alt="Scala" />
+  <img src="https://img.shields.io/badge/Apache%20Airflow-161b22?style=flat-square&logo=apacheairflow&logoColor=38bdf8" alt="Apache Airflow" />
+  <img src="https://img.shields.io/badge/Delta%20Lake-161b22?style=flat-square&logo=databricks&logoColor=38bdf8" alt="Delta Lake" />
+  <img src="https://img.shields.io/badge/EMR%20on%20EKS-161b22?style=flat-square&logo=amazonwebservices&logoColor=38bdf8" alt="EMR on EKS" />
+  <img src="https://img.shields.io/badge/Databricks-161b22?style=flat-square&logo=databricks&logoColor=38bdf8" alt="Databricks" />
+  <img src="https://img.shields.io/badge/Kafka-161b22?style=flat-square&logo=apachekafka&logoColor=38bdf8" alt="Kafka" />
+  <img src="https://img.shields.io/badge/Kubernetes-161b22?style=flat-square&logo=kubernetes&logoColor=38bdf8" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/AWS-161b22?style=flat-square&logo=amazonwebservices&logoColor=e2e8f0" alt="AWS" />
+  <img src="https://img.shields.io/badge/GCP-161b22?style=flat-square&logo=googlecloud&logoColor=e2e8f0" alt="GCP" />
+  <br />
+  <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=e2e8f0" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-161b22?style=flat-square&logo=postgresql&logoColor=e2e8f0" alt="SQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=e2e8f0" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=e2e8f0" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=e2e8f0" alt="Docker" />
+  <img src="https://img.shields.io/badge/vLLM-161b22?style=flat-square&logo=pytorch&logoColor=7dd3fc" alt="vLLM" />
+  <img src="https://img.shields.io/badge/MLX-161b22?style=flat-square&logo=apple&logoColor=7dd3fc" alt="MLX" />
+  <img src="https://img.shields.io/badge/Multi--Agent%20AI-161b22?style=flat-square&logoColor=7dd3fc" alt="Multi-Agent AI" />
+  <img src="https://img.shields.io/badge/MCP-161b22?style=flat-square&logoColor=7dd3fc" alt="MCP" />
 </p>
+
+---
+
+### Background
+
+- **Plume Design** — Data Engineer *(Jan 2026 – Present)* · Intern *(Jan 2025 – Dec 2025)* — zero-downtime Airflow **1.x → 2.x → 3.x** upgrades, live on-call & RCA (`32 TiB` Postgres bloat, Spark shuffle, Delta MERGE, K8s sidecars).
+- **Walchand Institute of Technology** — B.Tech in Electronics & Computer Engineering *(2022 – 2025 · 8.9 CGPA)*
