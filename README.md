@@ -22,7 +22,7 @@ Outside work, I benchmark local LLMs on an M2 Pro, lift weights (built [Iron Log
 **Data Engineering Intern · Plume Design** *(Jan 2025 – Dec 2025)*
 - First-line incident responder across Airflow and Databricks, zero-downtime **Airflow 1.x → 2.x → 3.x** upgrades, and top committer on [Project Lumos](https://github.com/goyal-chintan/project-lumos).
 
-**B.Tech in Electronics & Communication · Walchand Institute of Technology** *(2022 – 2025 · 8.9 CGPA)*
+**B.Tech in Electronics & Computer Engineering · Walchand Institute of Technology** *(2022 – 2025 · 8.9 CGPA)*
 
 ---
 
