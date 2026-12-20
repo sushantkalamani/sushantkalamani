@@ -1,6 +1,6 @@
 <h1 align="center">Sushant Kalamani</h1>
 <p align="center">
-  Data Engineer at <strong>Plume Design</strong> &nbsp;·&nbsp; Pune, India<br />
+  Data Engineer at <strong>Plume Design</strong><br />
   <em>Building towards Data Systems and AI</em>
 </p>
 
