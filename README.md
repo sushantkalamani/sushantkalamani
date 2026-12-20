@@ -16,9 +16,9 @@
 </p>
 
 <p align="center">
-  <a href="https://sushantkalamani.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-sushantkalamani.netlify.app-38bdf8?style=flat-square&labelColor=0d1117" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/sushantkalamani/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
-  <a href="mailto:sushantkalamani@gmail.com"><img src="https://img.shields.io/badge/Email-sushantkalamani%40gmail.com-e2e8f0?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
+  <a href="https://sushantkalamani.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-sushantkalamani.netlify.app-30363d?style=flat-square&labelColor=0d1117" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sushantkalamani/"><img src="https://img.shields.io/badge/LinkedIn-Connect-30363d?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
+  <a href="mailto:sushantkalamani@gmail.com"><img src="https://img.shields.io/badge/Email-sushantkalamani%40gmail.com-30363d?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
 </p>
 
 <br />
@@ -59,26 +59,26 @@
 ### Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Apache%20Spark-161b22?style=flat-square&logo=apachespark&logoColor=38bdf8" alt="Apache Spark" />
-  <img src="https://img.shields.io/badge/Scala-161b22?style=flat-square&logo=scala&logoColor=38bdf8" alt="Scala" />
-  <img src="https://img.shields.io/badge/Apache%20Airflow-161b22?style=flat-square&logo=apacheairflow&logoColor=38bdf8" alt="Apache Airflow" />
-  <img src="https://img.shields.io/badge/Delta%20Lake-161b22?style=flat-square&logo=databricks&logoColor=38bdf8" alt="Delta Lake" />
-  <img src="https://img.shields.io/badge/EMR%20on%20EKS-161b22?style=flat-square&logo=amazonwebservices&logoColor=38bdf8" alt="EMR on EKS" />
-  <img src="https://img.shields.io/badge/Databricks-161b22?style=flat-square&logo=databricks&logoColor=38bdf8" alt="Databricks" />
-  <img src="https://img.shields.io/badge/Kafka-161b22?style=flat-square&logo=apachekafka&logoColor=38bdf8" alt="Kafka" />
-  <img src="https://img.shields.io/badge/Kubernetes-161b22?style=flat-square&logo=kubernetes&logoColor=38bdf8" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/AWS-161b22?style=flat-square&logo=amazonwebservices&logoColor=e2e8f0" alt="AWS" />
-  <img src="https://img.shields.io/badge/GCP-161b22?style=flat-square&logo=googlecloud&logoColor=e2e8f0" alt="GCP" />
+  <img src="https://img.shields.io/badge/Apache%20Spark-161b22?style=flat-square&logo=apachespark&logoColor=e6edf3" alt="Apache Spark" />
+  <img src="https://img.shields.io/badge/Scala-161b22?style=flat-square&logo=scala&logoColor=e6edf3" alt="Scala" />
+  <img src="https://img.shields.io/badge/Apache%20Airflow-161b22?style=flat-square&logo=apacheairflow&logoColor=e6edf3" alt="Apache Airflow" />
+  <img src="https://img.shields.io/badge/Delta%20Lake-161b22?style=flat-square&logo=databricks&logoColor=e6edf3" alt="Delta Lake" />
+  <img src="https://img.shields.io/badge/EMR%20on%20EKS-161b22?style=flat-square&logo=amazonwebservices&logoColor=e6edf3" alt="EMR on EKS" />
+  <img src="https://img.shields.io/badge/Databricks-161b22?style=flat-square&logo=databricks&logoColor=e6edf3" alt="Databricks" />
+  <img src="https://img.shields.io/badge/Kafka-161b22?style=flat-square&logo=apachekafka&logoColor=e6edf3" alt="Kafka" />
+  <img src="https://img.shields.io/badge/Kubernetes-161b22?style=flat-square&logo=kubernetes&logoColor=e6edf3" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/AWS-161b22?style=flat-square&logo=amazonwebservices&logoColor=e6edf3" alt="AWS" />
+  <img src="https://img.shields.io/badge/GCP-161b22?style=flat-square&logo=googlecloud&logoColor=e6edf3" alt="GCP" />
   <br />
-  <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=e2e8f0" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-161b22?style=flat-square&logo=postgresql&logoColor=e2e8f0" alt="SQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=e2e8f0" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=e2e8f0" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=e2e8f0" alt="Docker" />
-  <img src="https://img.shields.io/badge/vLLM-161b22?style=flat-square&logo=pytorch&logoColor=7dd3fc" alt="vLLM" />
-  <img src="https://img.shields.io/badge/MLX-161b22?style=flat-square&logo=apple&logoColor=7dd3fc" alt="MLX" />
-  <img src="https://img.shields.io/badge/Multi--Agent%20AI-161b22?style=flat-square&logoColor=7dd3fc" alt="Multi-Agent AI" />
-  <img src="https://img.shields.io/badge/MCP-161b22?style=flat-square&logoColor=7dd3fc" alt="MCP" />
+  <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=e6edf3" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-161b22?style=flat-square&logo=postgresql&logoColor=e6edf3" alt="SQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=e6edf3" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=e6edf3" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=e6edf3" alt="Docker" />
+  <img src="https://img.shields.io/badge/vLLM-161b22?style=flat-square&logo=pytorch&logoColor=e6edf3" alt="vLLM" />
+  <img src="https://img.shields.io/badge/MLX-161b22?style=flat-square&logo=apple&logoColor=e6edf3" alt="MLX" />
+  <img src="https://img.shields.io/badge/Multi--Agent%20AI-161b22?style=flat-square&logoColor=e6edf3" alt="Multi-Agent AI" />
+  <img src="https://img.shields.io/badge/MCP-161b22?style=flat-square&logoColor=e6edf3" alt="MCP" />
 </p>
 
 ---

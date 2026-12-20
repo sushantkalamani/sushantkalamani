@@ -7,16 +7,16 @@
   <line x1="630" y1="22" x2="630" y2="74" stroke="#21262d" stroke-width="1"/>
 
   <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" text-anchor="middle">
-    <text x="105" y="45" font-size="26" font-weight="750" letter-spacing="-0.6" fill="#f8fafc">02 yrs</text>
-    <text x="105" y="68" font-size="12.5" font-weight="400" fill="#9ca3af">at Plume Design</text>
+    <text x="105" y="45" font-size="26" font-weight="700" letter-spacing="-0.6" fill="#f0f6fc">02 yrs</text>
+    <text x="105" y="68" font-size="12.5" font-weight="400" fill="#8b949e">at Plume Design</text>
 
-    <text x="315" y="45" font-size="26" font-weight="750" letter-spacing="-0.6" fill="#38bdf8">8+</text>
-    <text x="315" y="68" font-size="12.5" font-weight="400" fill="#9ca3af">prod deployments</text>
+    <text x="315" y="45" font-size="26" font-weight="700" letter-spacing="-0.6" fill="#f0f6fc">8+</text>
+    <text x="315" y="68" font-size="12.5" font-weight="400" fill="#8b949e">prod deployments</text>
 
-    <text x="525" y="45" font-size="26" font-weight="750" letter-spacing="-0.6" fill="#f8fafc">5–14h → 7m</text>
-    <text x="525" y="68" font-size="12.5" font-weight="400" fill="#9ca3af">DQ job RCA fix</text>
+    <text x="525" y="45" font-size="26" font-weight="700" letter-spacing="-0.6" fill="#f0f6fc">5–14h → 7m</text>
+    <text x="525" y="68" font-size="12.5" font-weight="400" fill="#8b949e">DQ job RCA fix</text>
 
-    <text x="735" y="45" font-size="26" font-weight="750" letter-spacing="-0.6" fill="#38bdf8">85 GiB</text>
-    <text x="735" y="68" font-size="12.5" font-weight="400" fill="#9ca3af">Delta storage reclaimed</text>
+    <text x="735" y="45" font-size="26" font-weight="700" letter-spacing="-0.6" fill="#f0f6fc">85 GiB</text>
+    <text x="735" y="68" font-size="12.5" font-weight="400" fill="#8b949e">Delta storage reclaimed</text>
   </g>
 </svg>
